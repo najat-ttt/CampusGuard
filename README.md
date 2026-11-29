@@ -1,6 +1,6 @@
 ﻿# CampusGuard
 
-A location-aware attendance prototype with a React portal, Node API, and PostgreSQL/PostGIS.
+CampusGuard provides a student and teacher web portal for attendance.
 
 ## Run locally
 
@@ -13,3 +13,4 @@ Checks
 npm install
 npm test
 npm run lint
+
