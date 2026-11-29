@@ -1,5 +1,6 @@
 ﻿# CampusGuard
 
+CampusGuard provides a student and teacher web portal for attendance.
 GitHub Actions checks CampusGuard on every push and pull request.
 
 ## Run locally
