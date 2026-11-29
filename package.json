@@ -1,0 +1,17 @@
+{
+  "name": "campusguard-attendance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CampusGuard location-aware attendance prototype",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=@campusguard/api",
+    "start": "npm run start --workspace=@campusguard/api",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
